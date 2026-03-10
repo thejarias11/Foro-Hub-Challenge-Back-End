@@ -403,7 +403,7 @@ Foro-Hub-Challenge-Back-End/
 
 ## 🤝 Contribuidores
 
-- **Desarrollador**: [Tu Nombre]
+- **Desarrollador**: David Arias
 - **Empresa**: Alura Latam
 - **Desafío**: ForoHub API Challenge
 
